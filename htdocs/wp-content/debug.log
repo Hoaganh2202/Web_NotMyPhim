@@ -1,0 +1,60 @@
+[28-Jul-2025 00:54:51 UTC] Array
+(
+    [error] => Array
+        (
+            [message] => You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.
+            [type] => insufficient_quota
+            [param] => 
+            [code] => insufficient_quota
+        )
+
+)
+
+[28-Jul-2025 00:59:57 UTC] Array
+(
+    [error] => Array
+        (
+            [message] => You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.
+            [type] => insufficient_quota
+            [param] => 
+            [code] => insufficient_quota
+        )
+
+)
+
+[28-Jul-2025 01:00:34 UTC] Array
+(
+    [error] => Array
+        (
+            [message] => The model `gpt-o4-mini` does not exist or you do not have access to it.
+            [type] => invalid_request_error
+            [param] => 
+            [code] => model_not_found
+        )
+
+)
+
+[28-Jul-2025 01:02:00 UTC] Array
+(
+    [error] => Array
+        (
+            [message] => The model `gpt-o4-mini` does not exist or you do not have access to it.
+            [type] => invalid_request_error
+            [param] => 
+            [code] => model_not_found
+        )
+
+)
+
+[28-Jul-2025 01:13:03 UTC] Array
+(
+    [error] => Array
+        (
+            [message] => The model `gpt-o4-mini` does not exist or you do not have access to it.
+            [type] => invalid_request_error
+            [param] => 
+            [code] => model_not_found
+        )
+
+)
+
